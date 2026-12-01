@@ -1,5 +1,9 @@
 ---
-tags: [setup, mcp, claude-code]
+tags:
+  - setup
+  - mcp
+  - claude-code
+  - windows
 created: 2026-11-30
 ---
 

@@ -1,5 +1,10 @@
 ---
-tags: [setup, mcp, claude-code, blender]
+tags:
+  - setup
+  - mcp
+  - claude-code
+  - blender
+  - windows
 created: 2026-11-30
 ---
 

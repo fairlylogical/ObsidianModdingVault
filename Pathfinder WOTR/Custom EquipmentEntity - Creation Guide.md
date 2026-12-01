@@ -31,14 +31,14 @@ Weapons are out of scope: their models do not go through EEs.
 
 No path is hardcoded in this note. Set these environment variables once (Git Bash profile or Windows user variables). Every script and command checks them first and **exits immediately if one is missing or does not point to an existing file or folder**.
 
-| Variable | Points to | Required by |
-|---|---|---|
-| `WOTR_GAME` | Game install folder (contains `blueprints.zip`, `Bundles`, `Wrath_Data`) | all |
-| `WOTR_TEMPLATE` | Owlcat modification template project (`Assets`, `Packages`, `ProjectSettings`, `Library`) | all |
-| `WOTR_UNITY` | `Unity.exe` of Unity 2020.3.48f1 | build |
-| `WOTR_MODS` | The game's `Modifications` folder in `AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous` | install, log |
-| `WOTR_ASSETSTUDIO` | AssetStudio folder (export vanilla meshes and textures) | custom meshes |
-| `WOTR_BLENDER` | `blender.exe` | custom meshes |
+| Variable           | Points to                                                                                              | Required by   |
+| ------------------ | ------------------------------------------------------------------------------------------------------ | ------------- |
+| `WOTR_GAME`        | Game install folder (contains `blueprints.zip`, `Bundles`, `Wrath_Data`)                               | all           |
+| `WOTR_TEMPLATE`    | Owlcat modification template project (`Assets`, `Packages`, `ProjectSettings`, `Library`)              | all           |
+| `WOTR_UNITY`       | `Unity.exe` of Unity 2020.3.48f1                                                                       | build         |
+| `WOTR_MODS`        | The game's `Modifications` folder in `AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous` | install, log  |
+| `WOTR_ASSETSTUDIO` | AssetStudio folder (export vanilla meshes and textures)                                                | custom meshes |
+| `WOTR_BLENDER`     | `blender.exe`                                                                                          | custom meshes |
 
 Derived: game code `$WOTR_GAME/Wrath_Data/Managed/Assembly-CSharp.dll`, vanilla blueprints `$WOTR_GAME/blueprints.zip`, GUID-to-bundle index `$WOTR_GAME/Bundles/locationlist.json` (parallel arrays `m_Guids`, `m_Bundles`), log `$WOTR_MODS/../GameLogFull.txt`, mod settings `$WOTR_MODS/../OwlcatModificationManagerSettings.json`.
 
