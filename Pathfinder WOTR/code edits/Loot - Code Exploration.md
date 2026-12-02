@@ -92,3 +92,14 @@ Elsewhere:
 - Local map marker: `UI/ServiceWindow/LocalMap/LocalMapMarkLoot.cs`
 
 #pathfinder #wotr #loot
+
+## 11. Random roll points (used by MaxLoot mod, 2026-12-01)
+Project: `C:\Users\lndr\mods\pathfinder_mods\MaxLootMod` (UMM, Harmony prefixes). **Not yet tested in game.**
+- `LootItemsPackVariable.AddItemsTo`: `Random.Range(m_CountFrom, m_CountTo + 1)`
+- `TrashLootSettings.RandomizeLoot(setting, cost, slots, rng)`: weighted category, random item ≤ budget, extra copies vs `ChanceToIncreaseItemsCount`. Total value is always the budget (leftover = gold).
+- `TrashLootSettings.RandomizeSuperTrashLoot`: `rng(1,4)` items, `rng(1,21)` gold
+- `TrashLootSettings.TryGetRandomItem`: used by `ContextActionAddRandomTrashItem`
+- `CombatRandomEncountersGenerator.GenerateChests`: `LootChance`, `NextRange(1, MaxChestsCount+1)`; budget split across chests
+- `BlueprintDungeonLoot.GetOptionalItems`: per-item `Probability`
+- `LootRandomItem`: weighted pick-one, mutually exclusive (left alone)
+- `RandomTrashLootConfig.FillLootComponent`: no callers in the decomp
